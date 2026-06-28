@@ -1,0 +1,7 @@
+
+<div class="card">
+    <img src="https://picsum.photos/id/1068/400/250" alt="Paris">
+    <h3>Paris</h3>
+    <p>France</p>
+    <button>Book Now</button>
+</div>
